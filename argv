@@ -1,0 +1,20 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(int argc, char *argv[])
+{
+    int a;
+
+    if (argc != 2) {
+        printf("使い方: ./main 数字\n");
+        return 1;
+    }
+
+    a = atoi(argv[1]);
+
+    if (a > 0) {
+        printf("正の数です\n");
+    }
+
+    return 0;
+}
